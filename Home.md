@@ -15,3 +15,4 @@ Welcome to the Nunc wiki!
 ![Signature logo (4)](https://github.com/user-attachments/assets/3d4af214-6e49-41bf-8164-2d8cc3362125)
 ![ATAMAI LOGO](https://github.com/user-attachments/assets/74aa9143-591f-40c7-80d3-38f10ff6f2f3)
 ![ATAMAI LOGO (1)](https://github.com/user-attachments/assets/196c5fc8-b0a6-4865-b26d-4dd617f8acf1)
+![nunc_sys_logo](https://github.com/user-attachments/assets/67688100-1e1f-458f-b48b-fb8bb99753a4)
